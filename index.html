@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensa Core</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.png" type="image/png">
+
+</head>
+<body>
+
+<div class="container page-break-after">
+    
+    <div class="print-button-container">
+        <button onclick="window.print()" class="print-button">
+            طباعة / حفظ كـ PDF
+        </button>
+    </div>
+    
+    <div class="header">
+        
+        <div class="logo-and-tagline-center">
+            <img src="sensa_core_logo.png" alt="SENSA CORE Logo" class="sensa-core-img-centered">
+            <p style="color: rgb(10, 10, 106);" class="tagline-centered">Healthcare and Diagnostic Products</p>
+        </div>
+        
+        <p style="color: rgb(10, 10, 106);" class="doc-code-right">F01-R04/SC/SERVICE/SOP/001</p>
+        
+        <div style="clear: both;"></div> 
+
+        <table class="claim-date-table">
+            <tr>
+                <td class="claim-label-cell">Claim No:</td>
+                <td class="claim-input-cell"><input type="text" class="input-text-claim" value="Cairo diagnostic"></td>
+                <td class="claim-label-cell">Date:</td>
+                <td class="claim-input-cell"><input type="text" class="input-text-claim"></td>
+            </tr>
+        </table>
+        
+        <h1>WARRANTY CLAIM FORM</h1>
+        <p class="note-header">This form is to be filled out completely and sent with the original spares in order to approve and settle the warranty. <br> <strong>Sensa Core Medical Instrumentation Pvt. Ltd.</strong> will not issue a new spares against warranty settlement without this completed form.</p>
+    </div>
+
+    <table>
+        <tr>
+            <td colspan="5" class="dealer-use-only-header">FOR DEALER'S USE ONLY</td>
+        </tr>
+        <tr>
+            <td class="label-cell">Dealer's Description:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text" value="Cairo diagnostic"></td>
+            <td class="label-cell">Analyzer Installation Date:</td>
+            <td class="input-cell"><input type="text" class="input-date"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Analyzer Model:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text"></td>
+            <td class="label-cell">Analyzer Serial No:</td>
+            <td class="input-cell"><input type="text" class="input-text" value="SoftwareVersion"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Analyzer Serial No:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text"></td>
+            <td class="label-cell">Spare Part Code(As per price list)</td>
+            <td class="input-cell"><input type="text" class="input-text"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Invoice Number with Date:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text"></td>
+            <td class="label-cell" colspan="2"></td>
+        </tr>
+        
+        <tr>
+            <td class="label-cell" rowspan="4">Faulty Spare/s with Detail Description (As per price list):</td>
+            <td class="input-cell" colspan="2" rowspan="4"><textarea class="input-multiline"></textarea></td>
+            <td class="label-cell fault-header" colspan="2">Being Return as:</td>
+        </tr>
+        <tr>
+            <td class="label-cell">Used:</td>
+            <td><div class="checkbox-container"><input type="checkbox"></div></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Unused:</td>
+            <td><div class="checkbox-container"><input type="checkbox"></div></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Defective:</td>
+            <td><div class="checkbox-container"><input type="checkbox" checked></div></td>
+        </tr>
+        
+        <tr>
+            <td class="label-cell">Item Sr. No/LOT No.:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text"></td>
+            <td class="label-cell" colspan="2" style="font-style: italic;">(Tick the suitable one)</td>
+        </tr>
+        <tr>
+            <td class="label-cell">Spare/Consumable installation date:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-text"></td>
+            <td class="label-cell" colspan="2"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Date of Breakdown:</td>
+            <td class="input-cell" colspan="2"><input type="text" class="input-date"></td>
+            <td class="label-cell" colspan="2"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Breakdown/Action Taken: (Please write in detail)</td>
+            <td class="input-cell" colspan="4"><textarea class="input-multiline detailed-action"></textarea></td>
+        </tr>
+    </table>
+
+    <div class="settlement-policy">
+        <p style="text-decoration: underline;">Warranty Settlement Policy:</p>
+        <ol>
+            <li>Dealer must give Sensa Core written information about the defect and notify them,as soon as a warranty claim is made.</li>
+            <li>Dealer must give demitles preceding information.Attachements of warranty claim forms must be sent to email of service@sensacore.com.</li>
+            <li>Consignment box must have the Dealer's Reference ID number mentioned on it.</li>
+            <li>With in seven days of notification date,the dealer must provide sensacore with this warranty claim form and the original parts.</li>
+            <li>A single spare or consumable is covered by a sigle warranty claim form.Multiple consumables or spare parts with a single warranty claim form won't be accepted.</li>
+            <li>The dealer must sent sensacore a copy of installation report in addition to the replacements and consumables.Without an installation report,a warranty claim will be denied.</li>
+            <li>On the warranty claim form,the dealer must enter the accurate invoice number and invoice date.</li>
+            <li>No settlement will be considered for any communication delays.</li>
+        </ol>
+        <p class="note">(Note: Breakdown supporting documents like images, analyzer prints or any write up will be appreciated).</p>
+    </div>
+
+    <div class="signature-area">
+        <div class="signature-text-left">
+            <p>Sign and Seal of the Dealer:</p>
+            <p class="sensa-core-use-text"><strong>For Sensa Core Use Only:</strong></p>
+        </div>
+        
+        <div class="signature-image-right">
+            <img src="dealer_signature.png" alt="Dealer Signature" class="signature-img-final">
+        </div>
+    </div>
+    
+    <table class="final-status-table">
+        <tr>
+            <td class="label-cell">Claim Accepted</td>
+            <td class="input-cell"><input type="text" class="input-text"></td>
+        </tr>
+        <tr>
+            <td class="label-cell">Claim Rejected</td>
+            <td class="input-cell"><input type="text" class="input-text"></td>
+        </tr>
+    </table>
+    <p class="company-signature-label">Sign and Seal of the Company</p>
+
+
+    <div class="footer-info">
+        <div class="sensa-core-text">SENSA CORE MEDICAL INSTRUMENTATION PVT. LTD.</div>
+        <p>Plot No: 3, EPIP Zone, Poshamyaklram, Sangareddy Dist, Hyderabad, Telangana, INDIA. - 502307, <br> Tel: +91 8455 223400, www.sensacore.com</p>
+    </div>
+
+</div>
+
+<div class="document-container">
+
+    <div class="doc-header second-page-header">
+        <!-- <p class="doc-tagline">SENSA CORE SUPPORTING DOCUMENTATION</p> -->
+        <img src="sensa_core_logo.png" alt="SENSA CORE Logo" class="sensa-core-img-centered">
+           <p  style="color: rgb(10, 10, 106);" class="tagline-centered">Healthcare and Diagnostic Products</p>
+        <p style="color: rgb(10, 10, 106);" class="doc-code-right">F01-R04/SC/SERVICE/SOP/001</p>
+
+
+    </div>
+
+    <div class="upload-controls">
+        <label for="imageUpload" class="upload-label">
+            انقر هنا لرفع صورة المستند التالف/المُرفق
+        </label>
+        <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+    </div>
+    
+    <div class="main-image-box">
+        <canvas id="contentCanvas"></canvas>
+        <p id="initialMessage" style="text-align: center; color: #999;">ستظهر الصورة التي قمت برفعها هنا.</p>
+    </div>
+
+    <div class="doc-footer second-page-footer">
+        <div class="signature-area-bottom">
+             <img style="display: flex; margin-left: 500px;" src="dealer_signature.png" alt="Company Stamp" class="signature-stamp-img">
+        </div>
+        <p class="company-name-footer">SENSA CORE MEDICAL INSTRUMENTATION PVT. LTD.</p>
+        <p class="company-address-footer">Plot No: 3, EPIP Zone, Poshamyaklram, Sangareddy Dist, Hyderabad, Telangana, INDIA. - 502307, <br> Tel: +91 8455 223400, www.sensacore.com</p>
+    </div>
+
+</div>
+
+<script>
+    document.getElementById('imageUpload').addEventListener('change', function(event) {
+        const file = event.target.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            const img = new Image();
+            img.onload = function() {
+                const canvas = document.getElementById('contentCanvas');
+                const box = document.querySelector('.main-image-box');
+                
+                // حساب الأبعاد لتوسيط الصورة داخل المربع (مع الحفاظ على النسبة)
+                const boxWidth = box.clientWidth - 10;
+                const boxHeight = box.clientHeight - 10;
+                
+                let ratio = Math.min(boxWidth / img.width, boxHeight / img.height);
+                let newWidth = img.width * ratio;
+                let newHeight = img.height * ratio;
+                
+                // تحديث أبعاد الـ Canvas
+                canvas.width = newWidth;
+                canvas.height = newHeight;
+                
+                const ctx = canvas.getContext('2d');
+                ctx.clearRect(0, 0, newWidth, newHeight);
+                ctx.drawImage(img, 0, 0, newWidth, newHeight);
+                
+                // إخفاء رسالة التنبيه وإظهار الـ Canvas
+                document.getElementById('initialMessage').style.display = 'none';
+                canvas.style.display = 'block';
+            }
+            img.src = e.target.result;
+        }
+        reader.readAsDataURL(file);
+    });
+    
+    // إخفاء الـ Canvas عند التحميل الأولي
+    document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('contentCanvas').style.display = 'none';
+    });
+</script>
+
+</body>
+</html>
